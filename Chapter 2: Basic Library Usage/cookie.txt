@@ -1,0 +1,7 @@
+# Netscape HTTP Cookie File
+# http://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file!  Do not edit.
+
+.baidu.com	TRUE	/	FALSE	1812159301	BAIDUID	D642754B638DC63662FC60E39E6E4022:FG=1
+.baidu.com	TRUE	/	FALSE	3928106948	BIDUPSID	D642754B638DC636630FE0C48A978423
+.baidu.com	TRUE	/	FALSE	3928106948	PSTM	1780623302

@@ -1,0 +1,21 @@
+[project]
+name = "Python3WebSpider"
+version = "0.1.0"
+description = "学习崔庆才的《Python3网络爬虫开发实战 第2版》"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aiodns>=4.0.0",
+    "aiohttp>=3.13.5",
+    "ipykernel>=7.2.0",
+    "requests[socks]>=2.33.1",
+    "requests-oauthlib>=2.0.0",
+    "selenium>=4.43.0",
+    "httpx[http2]>=0.28.1",
+    "lxml>=6.1.1",
+    "beautifulsoup4>=4.14.3",
+    "pyquery>=2.0.1",
+    "parsel>=1.11.0",
+    "pandas>=3.0.3",
+    "pymysql>=1.2.0",
+]
